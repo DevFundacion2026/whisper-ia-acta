@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuración sensible (API keys, tokens)
+.env
+
+# Archivos de audio (grandes)
+input/*.mp3
+input/*.ogg
+input/*.wav
+input/*.m4a
+input/*.flac
+
+# Transcripciones generadas
+output/
+whisper-local/output/

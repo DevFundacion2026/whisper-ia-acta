@@ -10,11 +10,8 @@ __pycache__/
 .env
 
 # Archivos de audio (grandes)
-input/*.mp3
-input/*.ogg
-input/*.wav
-input/*.m4a
-input/*.flac
+input/
+whisper-local/input/
 
 # Transcripciones generadas
 output/

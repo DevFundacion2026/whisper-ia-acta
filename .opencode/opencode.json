@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "whisper-transcriber": {
+      "description": "Proyecto de transcripción de audio a texto con Whisper/WhisperX, diarización de hablantes, API REST y GUI de escritorio.",
+      "mode": "subagent",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow",
+        "read": "allow"
+      }
+    }
+  }
+}

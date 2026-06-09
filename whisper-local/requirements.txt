@@ -1,0 +1,31 @@
+# ============================================================
+# DEPENDENCIAS DEL PROYECTO WHISPER LOCAL
+# ============================================================
+# Instalación: pip install -r requirements.txt
+
+# --- Whisper (OpenAI) ---
+# Motor de transcripción de audio a texto.
+# Modelo 'base' (~1.5GB) - buen balance velocidad/precisión
+openai-whisper>=20231117
+
+# --- FastAPI + Servidor ---
+# Framework web para la API y webhooks
+fastapi>=0.109.0
+# Servidor ASGI para correr FastAPI
+uvicorn[standard]>=0.27.0
+# Para recibir archivos en endpoints POST
+python-multipart>=0.0.6
+
+# --- Interfaz Gráfica ---
+# Moderna alternativa a Tkinter clásico
+customtkinter>=5.2.2
+
+# --- Utilidades ---
+# Cargar variables de entorno desde .env
+python-dotenv>=1.0.0
+
+# --- Diarización con WhisperX (OPCIONAL) ---
+# Separa la transcripción por hablantes.
+# Instalación: pip install whisperx
+# Requiere token de HuggingFace (ver .env)
+# whisperx>=3.1.0
